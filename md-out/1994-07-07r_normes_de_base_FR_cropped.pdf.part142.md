@@ -1,0 +1,68 @@
+
+ANNEXE 4: BATIMENTS ELEVES
+
+# 0 GENERALITES.
+
+# 0.1 Objet.
+
+Le présent règlement de base fixe les conditions minimales auxquelles doivent répondre la conception, la construction et l'aménagement des bâtiments élevés (BE) afin de :
+
+- a) prévenir la naissance, le développement et la propagation d'un incendie;
+- b) assurer la sécurité des personnes;
+- c) faciliter de façon préventive l'intervention du service d'incendie.
+
+# 0.2 Domaine d’application.
+
+# 0.2.1
+
+La présente annexe est applicable aux bâtiments suivants à construire et aux extensions suivantes de bâtiments existants, pour lesquels la demande de construction est introduite après le 31 décembre 1997 et avant le 1ᵉʳ décembre 2012 :
+
+1. les bâtiments élevés;
+2. les extensions de bâtiments qui après la réalisation forment un bâtiment élevé;
+3. les locaux ou parties de bâtiments élevés dans lesquels il y a une activité industrielle et dont la superficie totale est inférieure ou égale à 500 m², aux conditions suivantes :
+
+- - dans le bâtiment il y a principalement des activités non industrielles et la superficie totale des locaux avec activité industrielle est plus petite que la superficie du reste du bâtiment;
+- - les activités industrielles dans ces locaux sont des activités de soutien des activités non industrielles du même compartiment;
+- - il n’y a pas de locaux à occupation nocturne dans le compartiment où il y a des activités industrielles.
+
+# 0.2.2
+
+Sont cependant exclus du champ d’application de la présente annexe :
+
+1. les bâtiments industriels ;
+2. les bâtiments visés au point 4 du point 0.2.1 de l'annexe 3.
+
+# 0.3 Terminologie - voir annexe 1.
+
+# 0.4 Réaction au feu des matériaux - voir annexe 5.
+
+# 0.5 Planches [Les planches sont reprises aux endroits où elles sont mentionnées]
+
+# 0.5.1
+
+Planche I - Façades
+
+# 0.5.2
+
+Planche II - Façades
+
+# 0.5.3
+
+Planche III - Toitures des constructions voisines
+
+# 0.5.4
+
+Planche IV - Toitures
+
+# 1 IMPLANTATION ET CHEMINS D'ACCES.
+
+# 1.1 [Accessibilité et possibilités de stationnement des services d’incendie]
+
+Le bâtiment est accessible en permanence aux véhicules automobiles.
+
+Les véhicules disposeront pour cela d’une possibilité d’accès et d’une aire de stationnement:
+
+- - soit sur la chaussée carrossable de la voie publique;
+- - soit sur une voie d’accès spéciale à partir de la chaussée carrossable de la voie publique et
+
+

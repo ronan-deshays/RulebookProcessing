@@ -21,11 +21,31 @@ def extract_text_from_pdf(pdf_path: str, output_path: str | None = None) -> str:
         ),
     ).load_data(pdf_path)
 
-    markdown_text = documents[0].text if documents else ""
-    output_filename = output_path or f"{pdf_path}.md"
+    documents = list(documents or [])
+
+    if output_path and os.path.isdir(output_path):
+        base_root = os.path.join(
+            output_path, os.path.splitext(os.path.basename(pdf_path))[0]
+        )
+        base_ext = ".md"
+        output_filename = f"{base_root}{base_ext}"
+    else:
+        output_filename = output_path or f"{pdf_path}.md"
+        base_root, base_ext = os.path.splitext(output_filename)
+        if not base_ext:
+            base_ext = ".md"
+            output_filename = f"{base_root}{base_ext}"
+
+    markdown_text = "\n\n".join(doc.text for doc in documents)
     with open(output_filename, "w", encoding="utf-8") as md_file:
         md_file.write(markdown_text)
-    print(f"Markdown content written to: {output_filename}")
+    print(f"Combined markdown written to: {output_filename}")
+
+    for index, doc in enumerate(documents, start=1):
+        part_filename = f"{base_root}.part{index:03d}{base_ext}"
+        with open(part_filename, "w", encoding="utf-8") as md_file:
+            md_file.write(doc.text)
+    print(f"Wrote {len(documents)} part files with full API output.")
     return markdown_text
 
 
