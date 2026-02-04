@@ -15,7 +15,7 @@ def extract_text_from_pdf(pdf_path: str, output_path: str | None = None) -> str:
         result_type="markdown",
         skip_diagonal_text=True,
         show_progress=True,
-        parsing_instruction=(
+        user_prompt=(
             "Extract the text from the document in Markdown format, "
             "make sure all titles for sections/subsections/subsubsections keep their numbering"
         ),
