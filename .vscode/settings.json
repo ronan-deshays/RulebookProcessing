@@ -1,4 +1,7 @@
 {
     "python.analysis.autoImportCompletions": true,
-    "cursorpyright.analysis.autoImportCompletions": true
+    "cursorpyright.analysis.autoImportCompletions": true,
+    "powerquery.client.additionalSymbolsDirectories": [
+        "c:/Users/BE1C8L/source/repos/RulebookProcessing/.vscode/excel-pq-symbols"
+    ]
 }

@@ -1,7 +1,0 @@
-@prefix fro: <https://ontology.firebim.be/ontology/fro#> .
-
-fro:Section_6_1_2_6 a fro:Section ;
-    fro:hasID "6.1.2.6" ;
-    fro:hasOriginalText """<a href="https://ontology.firebim.be/ontology/fbo#Elevator">Liften</a> en <a href="https://ontology.firebim.be/ontology/fbo#Escalator">roltrappen</a>.
-Het <a href="https://ontology.firebim.be/ontology/fbo#Landing">bordes</a> van de <a href="https://ontology.firebim.be/ontology/fbo#Elevator">lift</a>(en) mag het <a href="https://ontology.firebim.be/ontology/fbo#Landing">bordes</a> van een of meerdere <a href="https://ontology.firebim.be/ontology/fbo#Escalator">roltrappen</a> zijn. Het geheel bestaande uit één of meer <a href="https://ontology.firebim.be/ontology/fbo#Shaft">schachten</a> en de eventuele <a href="https://ontology.firebim.be/ontology/fbo#MachineRoom">machinekamer</a>, alsook <a href="https://ontology.firebim.be/ontology/fbo#Landing">toegangsbordessen</a> van de <a href="https://ontology.firebim.be/ontology/fbo#Elevator">lift</a>(en) en de <a href="https://ontology.firebim.be/ontology/fbo#Escalator">roltrap</a>(pen), vormt dan slechts één geheel."""@nl .
-
